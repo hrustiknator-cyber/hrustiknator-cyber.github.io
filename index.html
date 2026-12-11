@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Рустам Афанасьев — студент-разработчик</title>
+  <meta name="description" content="Портфолио Рустама Афанасьева: Python, HTML, CSS, JavaScript. Ищу практику или стажировку.">
+  <meta property="og:title" content="Рустам Афанасьев — студент-разработчик">
+  <meta property="og:description" content="Python, HTML, CSS, JavaScript. Ищу практику или стажировку.">
+  <meta property="og:image" content="photo.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo">Рустам<span>.</span></a>
+      <nav class="nav">
+        <a href="#about">Обо мне</a>
+        <a href="#skills">Навыки</a>
+        <a href="#projects">Проекты</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <div class="hero__text">
+        <p class="mono accent">// студент-разработчик · Алматы</p>
+        <h1>Афанасьев Рустам</h1>
+        <p class="lead">Студент 3-го курса по специальности «Программное обеспечение». Пишу настольные приложения и игры на Python, делаю сайты на HTML, CSS и JavaScript.</p>
+        <div class="hero__buttons">
+          <a href="#projects" class="btn btn--primary">Смотреть проекты</a>
+          <a href="#contacts" class="btn btn--outline">Написать мне</a>
+        </div>
+      </div>
+      <img class="hero__photo" src="photo.webp" alt="Рустам Афанасьев" width="1500" height="2000">
+    </section>
+
+    <section id="about" class="section container split">
+      <h2>Обо мне</h2>
+      <div class="split__body">
+        <p>Учусь в Алматинском финансово-экономическом колледже. Программированием занимаюсь с 2022 года, когда прошёл курс по основам Python. Сейчас изучаю веб-разработку.</p>
+        <p>Мне нравится разбираться в новых задачах и доводить их до работающего результата. Умею работать в команде, спокойно отношусь к критике и быстро привыкаю к новым условиям. В свободное время хожу в горы, путешествую и играю в компьютерные игры.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="section container">
+      <h2>Навыки</h2>
+      <div class="grid grid--4">
+        <div class="card"><p class="mono accent">Python</p><p>Основы языка, Tkinter, SpellChecker. Простые приложения и игры.</p></div>
+        <div class="card"><p class="mono accent">HTML и CSS</p><p>Семантическая вёрстка, Flexbox, адаптивные страницы.</p></div>
+        <div class="card"><p class="mono accent">JavaScript</p><p>Работа с DOM, события, функции и массивы, localStorage.</p></div>
+        <div class="card"><p class="mono accent">Личные качества</p><p>Аналитическое мышление, ответственность, стрессоустойчивость.</p></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section container">
+      <div class="section__head">
+        <h2>Проекты</h2>
+        <div class="filters">
+          <button class="active" data-filter="all">Все</button>
+          <button data-filter="python">Python</button>
+          <button data-filter="web">Веб</button>
+        </div>
+      </div>
+      <div class="grid grid--3">
+        <article class="card project" data-type="python">
+          <p class="mono muted">01</p>
+          <h3>Проверка орфографии</h3>
+          <p>Настольное приложение: пользователь вводит текст, программа находит ошибки и предлагает варианты исправления.</p>
+          <ul class="tags"><li>Python</li><li>Tkinter</li><li>SpellChecker</li></ul>
+          <div class="project__links">
+            <a href="https://github.com/hrustiknator-cyber/spell-checker" target="_blank" rel="noopener">Код на GitHub →</a>
+          </div>
+        </article>
+        <article class="card project" data-type="python">
+          <p class="mono muted">02</p>
+          <h3>Игра «Змейка»</h3>
+          <p>Аркадная игра с подсчётом очков и постепенным ускорением, управление с клавиатуры.</p>
+          <ul class="tags"><li>Python</li><li>Tkinter</li></ul>
+          <div class="project__links">
+            <a href="https://github.com/hrustiknator-cyber/snake-game" target="_blank" rel="noopener">Код на GitHub →</a>
+          </div>
+        </article>
+        <article class="card project" data-type="web">
+          <p class="mono muted">03</p>
+          <h3>Сайт-визитка</h3>
+          <p>Адаптивная страница с разделами «Обо мне», «Навыки» и «Контакты», плавной прокруткой и фильтром проектов. Этот сайт.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <div class="project__links">
+            <a href="https://github.com/hrustiknator-cyber/hrustiknator-cyber.github.io" target="_blank" rel="noopener">Код на GitHub →</a>
+          </div>
+        </article>
+        <article class="card project" data-type="web">
+          <p class="mono muted">04</p>
+          <h3>Список задач</h3>
+          <p>Веб-приложение для добавления, отметки и удаления задач. Данные сохраняются в localStorage.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <div class="project__links">
+            <a href="https://hrustiknator-cyber.github.io/todo-list/" target="_blank" rel="noopener">Открыть демо →</a>
+            <a href="https://github.com/hrustiknator-cyber/todo-list" target="_blank" rel="noopener">Код →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container split">
+      <h2>Образование</h2>
+      <ul class="timeline">
+        <li><span class="mono accent">2024 — сейчас</span><div><b>Алматинский финансово-экономический колледж</b><small>Программное обеспечение, 3 курс</small></div></li>
+        <li><span class="mono accent">2022</span><div><b>Курс по основам Python</b></div></li>
+        <li><span class="mono accent">2016 — 2024</span><div><b>Общеобразовательная школа, г. Караганда</b></div></li>
+      </ul>
+    </section>
+
+    <section id="contacts" class="container">
+      <div class="contact">
+        <div>
+          <h2>Давайте работать вместе</h2>
+          <p>Ищу практику или стажировку в веб-разработке или на Python.</p>
+        </div>
+        <div class="contact__list">
+          <a href="mailto:hrustiknator@gmail.com">hrustiknator@gmail.com</a>
+          <a href="tel:+77005700404">+7 700 570-04-04</a>
+          <a href="https://github.com/hrustiknator-cyber" target="_blank" rel="noopener">github.com/hrustiknator-cyber</a>
+          <span>Алматы, Казахстан</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">© 2026 Рустам Афанасьев</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
